@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DataAccess/DataAccess.csproj" />
+  <Project Path="Models/Models.csproj" />
+  <Project Path="Utility/Utility.csproj" />
+  <Project Path="Web/Web.csproj" />
+</Solution>
